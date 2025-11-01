@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Tablas de Verdad</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Generador de Tablas de Verdad</h1>
+        
+        <p>
+            Escribe tu expresión lógica. Usa variables de una sola letra (p, q, r...).
+            <br>
+            Operadores permitidos: <strong>AND</strong>, <strong>OR</strong>, <strong>NOT</strong>.
+            <br>
+            ejemplo: p AND q
+            <br>
+            Maria Cristina Perez Ortiz
+        </p>
+
+        <div class="input-area">
+            <input type="text" id="expressionInput" placeholder="Ej: p AND (q OR NOT p)">
+            <button id="generateBtn">Generar Tabla</button>
+        </div>
+
+        <div id="tableContainer">
+            </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
